@@ -1,0 +1,7 @@
+{
+  "name": "Message ",
+  "description": "An app that tells you the end of a game's story.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
